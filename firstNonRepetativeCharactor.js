@@ -27,5 +27,5 @@ function firstNonRepetativeChar(str)
 
 console.log(firstNonRepetativeChar("amol pawar"))
 console.log(firstNonRepetativeChar("aabbccddeeff"))
-console.log(firstNonRepetativeChar("aabbccddeeffg"))
+console.log(firstNonRepetativeChar(""))
 console.log(firstNonRepetativeChar("aabb"))
