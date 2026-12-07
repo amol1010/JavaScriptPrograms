@@ -26,6 +26,7 @@ function printDuplicateChar(str)
         if(count[key]>1)
         {
             console.log(key+count[key])
+            console.log(key)
         }
     }
 }
