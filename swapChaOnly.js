@@ -3,28 +3,30 @@
 
 function swapCharOnly(str)
 {
+    let arr=str.split("")
+     
     let left ="0"
-    let right = str.length-1
-
-     let array= str.split("")
+    let  right=str.length-1;
     while(left<right)
     {
-        if(!(/[a-zA-Z]/.test(array[left])))
+        if(!/[a-zA-Z]/.test(arr[left]))
         {
             left++
         }
-        else if(!(/[a-zA-Z]/.test(array[right])))
+        else if(!/[a-zA-Z]/.test(arr[right]))
         {
             right--
         }
         else
         {
-            [array[left], array[right]] = [array[right], array[left]]
+            let temp=arr[left]
+            arr[left]=arr[right]
+            arr[right]=temp
             left++
             right--
         }
     }
-    return array.join("")
+    return arr.join("")
 }
 
-console.log(swapCharOnly("a,b$c"))
+console.log(swapCharOnly("a,b$c")) // output: "c,b$a"
