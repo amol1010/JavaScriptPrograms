@@ -7,3 +7,8 @@ let mapArray=[1,2,3,4,5]
 
 let result = mapArray.map((num)=>num*2)
 console.log(result)
+
+// sequre the each element from given array 
+
+let res =mapArray.map((num)=>num*num)
+console.log(res);
